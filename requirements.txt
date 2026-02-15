@@ -1,0 +1,16 @@
+# Core dependencies
+torch>=1.13.0
+hydra-core>=1.2
+omegaconf>=2.1.0
+
+# RL training
+rl-games>=1.6.0
+gym==0.23.1
+
+# Logging and visualization
+tensorboardX>=2.5
+wandb>=0.13.0
+
+# Utilities
+numpy>=1.20.0
+pyyaml>=5.4

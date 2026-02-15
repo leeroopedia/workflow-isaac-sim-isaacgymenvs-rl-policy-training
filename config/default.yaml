@@ -1,0 +1,42 @@
+# Default configuration for RL Policy Training workflow
+# Override any value via CLI: python scripts/train.py task=Cartpole num_envs=1024
+
+# Task selection
+task_name: Cartpole
+num_envs: 512
+
+# Random seed (-1 for random)
+seed: 42
+torch_deterministic: false
+
+# Device configuration
+physics_engine: physx
+sim_device: "cuda:0"
+rl_device: "cuda:0"
+graphics_device_id: 0
+pipeline: gpu
+
+# Training control
+max_iterations: 500
+test: false
+checkpoint: ""
+sigma: ""
+headless: true
+
+# Logging
+wandb_activate: false
+wandb_project: "isaacgymenvs"
+wandb_entity: ""
+wandb_group: ""
+wandb_name: ""
+wandb_tags: []
+wandb_logcode_dir: ""
+
+# Video capture
+capture_video: false
+capture_video_freq: 1464
+capture_video_len: 100
+force_render: true
+
+# Multi-GPU
+multi_gpu: false
